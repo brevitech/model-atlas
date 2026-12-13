@@ -1,0 +1,59 @@
+[
+  {
+    "id": "hf",
+    "name": "Hugging Face model cards",
+    "kind": "model-specs",
+    "url": "https://huggingface.co",
+    "status": "manual",
+    "note": "Parameter counts, licences, configs copied from public model cards/config.json."
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA product pages & datasheets",
+    "kind": "hardware-specs",
+    "url": "https://www.nvidia.com",
+    "status": "manual"
+  },
+  {
+    "id": "amd",
+    "name": "AMD product pages",
+    "kind": "hardware-specs",
+    "url": "https://www.amd.com",
+    "status": "manual"
+  },
+  {
+    "id": "intel",
+    "name": "Intel product pages / ARK",
+    "kind": "hardware-specs",
+    "url": "https://www.intel.com",
+    "status": "manual"
+  },
+  {
+    "id": "apple",
+    "name": "Apple tech specs",
+    "kind": "hardware-specs",
+    "url": "https://www.apple.com",
+    "status": "manual"
+  },
+  {
+    "id": "retail-in",
+    "name": "Indian retailer / distributor feeds",
+    "kind": "pricing",
+    "status": "not-connected",
+    "note": "Awaiting authorised feeds or affiliate programmes. All India prices are illustrative samples."
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud GPU pricing",
+    "kind": "pricing",
+    "status": "not-connected",
+    "note": "Awaiting provider APIs. All cloud rates are illustrative samples."
+  },
+  {
+    "id": "fx",
+    "name": "Currency rates API",
+    "kind": "fx",
+    "status": "not-connected",
+    "note": "Static sample table until an FX provider is chosen."
+  }
+]

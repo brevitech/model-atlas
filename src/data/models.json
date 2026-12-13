@@ -1,0 +1,942 @@
+[
+  {
+    "id": "llama-3.1-8b",
+    "name": "Llama 3.1 8B Instruct",
+    "developer": "Meta",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA)",
+    "paramsB": 8.03,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Llama 3.1 Community License",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 32,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: meta-llama/Llama-3.1-8B-Instruct",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+    },
+    "featured": true
+  },
+  {
+    "id": "llama-3.3-70b",
+    "name": "Llama 3.3 70B Instruct",
+    "developer": "Meta",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA)",
+    "paramsB": 70.6,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Llama 3.3 Community License",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m",
+      "gguf-q2_k"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 80,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: meta-llama/Llama-3.3-70B-Instruct",
+      "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+    },
+    "featured": true
+  },
+  {
+    "id": "llama-3.1-405b",
+    "name": "Llama 3.1 405B Instruct",
+    "developer": "Meta",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA)",
+    "paramsB": 405,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Llama 3.1 Community License",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int4",
+      "gguf-q4_k_m",
+      "gguf-q2_k"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "llama.cpp"
+    ],
+    "kv": {
+      "layers": 126,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: meta-llama/Llama-3.1-405B-Instruct",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-405B-Instruct"
+    }
+  },
+  {
+    "id": "qwen2.5-7b",
+    "name": "Qwen2.5 7B Instruct",
+    "developer": "Alibaba Qwen",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA)",
+    "paramsB": 7.61,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 28,
+      "kvHeads": 4,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: Qwen/Qwen2.5-7B-Instruct",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
+    },
+    "notes": "32K native context; 128K via YaRN rope scaling."
+  },
+  {
+    "id": "qwen2.5-32b",
+    "name": "Qwen2.5 32B Instruct",
+    "developer": "Alibaba Qwen",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA)",
+    "paramsB": 32.5,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 64,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: Qwen/Qwen2.5-32B-Instruct",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct"
+    },
+    "notes": "32K native context; 128K via YaRN rope scaling."
+  },
+  {
+    "id": "qwen3-30b-a3b",
+    "name": "Qwen3 30B-A3B",
+    "developer": "Alibaba Qwen",
+    "category": "llm",
+    "architecture": "Mixture-of-Experts decoder (128 experts, 8 active)",
+    "paramsB": 30.5,
+    "activeParamsB": 3.3,
+    "contextLength": 32768,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 48,
+      "kvHeads": 4,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: Qwen/Qwen3-30B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B"
+    },
+    "featured": true,
+    "notes": "32K native context; 128K via YaRN."
+  },
+  {
+    "id": "gpt-oss-20b",
+    "name": "gpt-oss-20b",
+    "developer": "OpenAI",
+    "category": "llm",
+    "architecture": "Mixture-of-Experts decoder",
+    "paramsB": 21,
+    "activeParamsB": 3.6,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "mxfp4",
+      "bf16",
+      "gguf-q8_0"
+    ],
+    "runtimes": [
+      "vllm",
+      "transformers",
+      "ollama",
+      "llama.cpp",
+      "lm-studio"
+    ],
+    "kv": {
+      "layers": 24,
+      "kvHeads": 8,
+      "headDim": 64
+    },
+    "source": {
+      "label": "Hugging Face: openai/gpt-oss-20b",
+      "url": "https://huggingface.co/openai/gpt-oss-20b"
+    },
+    "featured": true,
+    "notes": "Alternates sliding-window and full attention; KV estimate here is conservative (assumes full attention on all layers)."
+  },
+  {
+    "id": "gpt-oss-120b",
+    "name": "gpt-oss-120b",
+    "developer": "OpenAI",
+    "category": "llm",
+    "architecture": "Mixture-of-Experts decoder",
+    "paramsB": 117,
+    "activeParamsB": 5.1,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "mxfp4",
+      "bf16",
+      "gguf-q8_0"
+    ],
+    "runtimes": [
+      "vllm",
+      "transformers",
+      "ollama",
+      "llama.cpp",
+      "lm-studio"
+    ],
+    "kv": {
+      "layers": 36,
+      "kvHeads": 8,
+      "headDim": 64
+    },
+    "source": {
+      "label": "Hugging Face: openai/gpt-oss-120b",
+      "url": "https://huggingface.co/openai/gpt-oss-120b"
+    },
+    "notes": "Alternates sliding-window and full attention; KV estimate here is conservative."
+  },
+  {
+    "id": "mistral-7b-v0.3",
+    "name": "Mistral 7B Instruct v0.3",
+    "developer": "Mistral AI",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA)",
+    "paramsB": 7.25,
+    "contextLength": 32768,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 32,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: mistralai/Mistral-7B-Instruct-v0.3",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
+    }
+  },
+  {
+    "id": "mixtral-8x7b",
+    "name": "Mixtral 8x7B Instruct",
+    "developer": "Mistral AI",
+    "category": "llm",
+    "architecture": "Sparse Mixture-of-Experts (8 experts, 2 active)",
+    "paramsB": 46.7,
+    "activeParamsB": 12.9,
+    "contextLength": 32768,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 32,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "source": {
+      "label": "Hugging Face: mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "url": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1"
+    }
+  },
+  {
+    "id": "deepseek-r1",
+    "name": "DeepSeek-R1",
+    "developer": "DeepSeek",
+    "category": "llm",
+    "architecture": "MoE decoder with Multi-head Latent Attention",
+    "paramsB": 671,
+    "activeParamsB": 37,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "MIT",
+    "quantisations": [
+      "fp8",
+      "bf16",
+      "int4",
+      "gguf-q4_k_m",
+      "gguf-q2_k"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "llama.cpp"
+    ],
+    "kv": {
+      "layers": 61,
+      "kvHeads": 1,
+      "headDim": 576,
+      "kvElementsPerTokenPerLayer": 576
+    },
+    "source": {
+      "label": "Hugging Face: deepseek-ai/DeepSeek-R1",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+    },
+    "featured": true,
+    "notes": "Released natively in FP8. MLA compresses the KV cache to 576 elements per token per layer."
+  },
+  {
+    "id": "gemma-2-9b",
+    "name": "Gemma 2 9B IT",
+    "developer": "Google",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (GQA, local/global attention)",
+    "paramsB": 9.24,
+    "contextLength": 8192,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Gemma Terms of Use",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 42,
+      "kvHeads": 8,
+      "headDim": 256
+    },
+    "source": {
+      "label": "Hugging Face: google/gemma-2-9b-it",
+      "url": "https://huggingface.co/google/gemma-2-9b-it"
+    }
+  },
+  {
+    "id": "phi-3.5-mini",
+    "name": "Phi-3.5 mini Instruct",
+    "developer": "Microsoft",
+    "category": "llm",
+    "architecture": "Dense decoder transformer (MHA)",
+    "paramsB": 3.82,
+    "contextLength": 131072,
+    "modalities": [
+      "text"
+    ],
+    "licence": "MIT",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q6_k",
+      "gguf-q5_k_m",
+      "gguf-q4_k_m",
+      "gguf-q3_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "tgi",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 32,
+      "kvHeads": 32,
+      "headDim": 96
+    },
+    "source": {
+      "label": "Hugging Face: microsoft/Phi-3.5-mini-instruct",
+      "url": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct"
+    }
+  },
+  {
+    "id": "qwen2.5-vl-7b",
+    "name": "Qwen2.5-VL 7B Instruct",
+    "developer": "Alibaba Qwen",
+    "category": "vision",
+    "architecture": "Vision encoder + decoder LLM",
+    "paramsB": 8.29,
+    "contextLength": 32768,
+    "modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q4_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 28,
+      "kvHeads": 4,
+      "headDim": 128
+    },
+    "workloadOverheadGB": 1.5,
+    "source": {
+      "label": "Hugging Face: Qwen/Qwen2.5-VL-7B-Instruct",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
+    },
+    "featured": true,
+    "notes": "Image tokens consume context; high-resolution images raise memory use."
+  },
+  {
+    "id": "llama-3.2-11b-vision",
+    "name": "Llama 3.2 11B Vision Instruct",
+    "developer": "Meta",
+    "category": "vision",
+    "architecture": "Vision adapter (cross-attention) + decoder LLM",
+    "paramsB": 10.6,
+    "contextLength": 131072,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "licence": "Llama 3.2 Community License",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q4_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "transformers",
+      "ollama",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 40,
+      "kvHeads": 8,
+      "headDim": 128
+    },
+    "workloadOverheadGB": 1.5,
+    "source": {
+      "label": "Hugging Face: meta-llama/Llama-3.2-11B-Vision-Instruct",
+      "url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct"
+    }
+  },
+  {
+    "id": "gemma-3-27b",
+    "name": "Gemma 3 27B IT",
+    "developer": "Google",
+    "category": "multimodal",
+    "architecture": "Vision encoder + decoder LLM (local/global attention)",
+    "paramsB": 27.4,
+    "contextLength": 131072,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "licence": "Gemma Terms of Use",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "int8",
+      "int4",
+      "gguf-q8_0",
+      "gguf-q4_k_m"
+    ],
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "transformers",
+      "llama.cpp",
+      "ollama",
+      "lm-studio",
+      "mlx"
+    ],
+    "kv": {
+      "layers": 62,
+      "kvHeads": 16,
+      "headDim": 128
+    },
+    "workloadOverheadGB": 1,
+    "source": {
+      "label": "Hugging Face: google/gemma-3-27b-it",
+      "url": "https://huggingface.co/google/gemma-3-27b-it"
+    },
+    "featured": true,
+    "notes": "5:1 local/global attention lowers real KV use; estimate here is conservative."
+  },
+  {
+    "id": "whisper-large-v3",
+    "name": "Whisper large-v3",
+    "developer": "OpenAI",
+    "category": "speech",
+    "architecture": "Encoder-decoder transformer (speech-to-text)",
+    "paramsB": 1.55,
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "licence": "MIT",
+    "quantisations": [
+      "bf16",
+      "int8",
+      "gguf-q8_0",
+      "gguf-q5_k_m"
+    ],
+    "runtimes": [
+      "transformers",
+      "whisper.cpp",
+      "onnx",
+      "mlx"
+    ],
+    "workloadOverheadGB": 1,
+    "source": {
+      "label": "Hugging Face: openai/whisper-large-v3",
+      "url": "https://huggingface.co/openai/whisper-large-v3"
+    },
+    "featured": true
+  },
+  {
+    "id": "whisper-large-v3-turbo",
+    "name": "Whisper large-v3 turbo",
+    "developer": "OpenAI",
+    "category": "speech",
+    "architecture": "Encoder-decoder transformer (pruned decoder)",
+    "paramsB": 0.809,
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "licence": "MIT",
+    "quantisations": [
+      "bf16",
+      "int8",
+      "gguf-q8_0",
+      "gguf-q5_k_m"
+    ],
+    "runtimes": [
+      "transformers",
+      "whisper.cpp",
+      "onnx",
+      "mlx"
+    ],
+    "workloadOverheadGB": 0.75,
+    "source": {
+      "label": "Hugging Face: openai/whisper-large-v3-turbo",
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo"
+    }
+  },
+  {
+    "id": "bge-m3",
+    "name": "BGE-M3",
+    "developer": "BAAI",
+    "category": "embedding",
+    "architecture": "XLM-RoBERTa encoder (dense + sparse + multi-vector)",
+    "paramsB": 0.568,
+    "contextLength": 8192,
+    "modalities": [
+      "text"
+    ],
+    "licence": "MIT",
+    "quantisations": [
+      "fp32",
+      "bf16",
+      "int8"
+    ],
+    "runtimes": [
+      "sentence-transformers",
+      "transformers",
+      "onnx",
+      "vllm"
+    ],
+    "workloadOverheadGB": 0.75,
+    "source": {
+      "label": "Hugging Face: BAAI/bge-m3",
+      "url": "https://huggingface.co/BAAI/bge-m3"
+    }
+  },
+  {
+    "id": "nomic-embed-v1.5",
+    "name": "nomic-embed-text v1.5",
+    "developer": "Nomic AI",
+    "category": "embedding",
+    "architecture": "BERT-style encoder (Matryoshka)",
+    "paramsB": 0.137,
+    "contextLength": 8192,
+    "modalities": [
+      "text"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "fp32",
+      "bf16",
+      "gguf-q8_0"
+    ],
+    "runtimes": [
+      "sentence-transformers",
+      "transformers",
+      "ollama",
+      "llama.cpp",
+      "onnx"
+    ],
+    "workloadOverheadGB": 0.5,
+    "source": {
+      "label": "Hugging Face: nomic-ai/nomic-embed-text-v1.5",
+      "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5"
+    },
+    "featured": true
+  },
+  {
+    "id": "sdxl-base",
+    "name": "Stable Diffusion XL base 1.0",
+    "developer": "Stability AI",
+    "category": "image-gen",
+    "architecture": "Latent diffusion (UNet) + 2 text encoders",
+    "paramsB": 3.5,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "licence": "CreativeML Open RAIL++-M",
+    "quantisations": [
+      "bf16",
+      "fp8"
+    ],
+    "runtimes": [
+      "diffusers",
+      "comfyui"
+    ],
+    "workloadOverheadGB": 3,
+    "source": {
+      "label": "Hugging Face: stabilityai/stable-diffusion-xl-base-1.0",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+    },
+    "featured": true,
+    "notes": "Overhead assumes 1024x1024, batch 1."
+  },
+  {
+    "id": "flux.1-dev",
+    "name": "FLUX.1 [dev]",
+    "developer": "Black Forest Labs",
+    "category": "image-gen",
+    "architecture": "Rectified-flow transformer (12B) + T5-XXL & CLIP encoders",
+    "paramsB": 12,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "licence": "FLUX.1 [dev] Non-Commercial License",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "gguf-q8_0",
+      "gguf-q4_k_m"
+    ],
+    "runtimes": [
+      "diffusers",
+      "comfyui"
+    ],
+    "workloadOverheadGB": 4,
+    "source": {
+      "label": "Hugging Face: black-forest-labs/FLUX.1-dev",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+    },
+    "notes": "Parameter count is the image transformer only. The T5-XXL text encoder (~4.7B) needs ~9.5 GB more at BF16 unless offloaded or quantised."
+  },
+  {
+    "id": "flux.1-schnell",
+    "name": "FLUX.1 [schnell]",
+    "developer": "Black Forest Labs",
+    "category": "image-gen",
+    "architecture": "Rectified-flow transformer (12B), timestep-distilled",
+    "paramsB": 12,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "gguf-q8_0",
+      "gguf-q4_k_m"
+    ],
+    "runtimes": [
+      "diffusers",
+      "comfyui"
+    ],
+    "workloadOverheadGB": 4,
+    "source": {
+      "label": "Hugging Face: black-forest-labs/FLUX.1-schnell",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+    },
+    "notes": "Parameter count is the image transformer only; T5-XXL encoder adds memory unless offloaded."
+  },
+  {
+    "id": "wan2.1-t2v-14b",
+    "name": "Wan2.1 T2V 14B",
+    "developer": "Wan-AI (Alibaba)",
+    "category": "video-gen",
+    "architecture": "Diffusion transformer (video) + umT5 encoder + 3D VAE",
+    "paramsB": 14,
+    "modalities": [
+      "text",
+      "video"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8",
+      "gguf-q8_0",
+      "gguf-q4_k_m"
+    ],
+    "runtimes": [
+      "diffusers",
+      "comfyui"
+    ],
+    "workloadOverheadGB": 10,
+    "source": {
+      "label": "Hugging Face: Wan-AI/Wan2.1-T2V-14B",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-14B"
+    },
+    "featured": true,
+    "notes": "Overhead heuristic assumes 720p short clips; long or high-resolution clips need far more."
+  },
+  {
+    "id": "wan2.1-t2v-1.3b",
+    "name": "Wan2.1 T2V 1.3B",
+    "developer": "Wan-AI (Alibaba)",
+    "category": "video-gen",
+    "architecture": "Diffusion transformer (video) + umT5 encoder + 3D VAE",
+    "paramsB": 1.3,
+    "modalities": [
+      "text",
+      "video"
+    ],
+    "licence": "Apache 2.0",
+    "quantisations": [
+      "bf16",
+      "fp8"
+    ],
+    "runtimes": [
+      "diffusers",
+      "comfyui"
+    ],
+    "workloadOverheadGB": 5,
+    "source": {
+      "label": "Hugging Face: Wan-AI/Wan2.1-T2V-1.3B",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B"
+    },
+    "notes": "Overhead heuristic assumes 480p short clips and includes the text encoder."
+  }
+]

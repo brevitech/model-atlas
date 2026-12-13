@@ -1,0 +1,16 @@
+[
+  { "id": "llama.cpp", "name": "llama.cpp", "backends": ["cuda", "rocm", "metal", "oneapi", "vulkan", "cpu"], "formats": ["gguf"], "url": "https://github.com/ggml-org/llama.cpp" },
+  { "id": "ollama", "name": "Ollama", "backends": ["cuda", "rocm", "metal", "cpu"], "formats": ["gguf"], "url": "https://github.com/ollama/ollama" },
+  { "id": "lm-studio", "name": "LM Studio", "backends": ["cuda", "rocm", "metal", "vulkan", "cpu"], "formats": ["gguf", "native", "weight-only"], "url": "https://lmstudio.ai" },
+  { "id": "vllm", "name": "vLLM", "backends": ["cuda", "rocm", "oneapi", "gaudi"], "formats": ["native", "fp8", "weight-only"], "url": "https://github.com/vllm-project/vllm" },
+  { "id": "sglang", "name": "SGLang", "backends": ["cuda", "rocm"], "formats": ["native", "fp8", "weight-only"], "url": "https://github.com/sgl-project/sglang" },
+  { "id": "tensorrt-llm", "name": "TensorRT-LLM", "backends": ["cuda"], "formats": ["native", "fp8", "weight-only"], "url": "https://github.com/NVIDIA/TensorRT-LLM" },
+  { "id": "tgi", "name": "Text Generation Inference", "backends": ["cuda", "rocm", "gaudi"], "formats": ["native", "fp8", "weight-only"], "url": "https://github.com/huggingface/text-generation-inference" },
+  { "id": "transformers", "name": "Hugging Face Transformers", "backends": ["cuda", "rocm", "metal", "oneapi", "gaudi", "cpu"], "formats": ["native", "weight-only"], "url": "https://github.com/huggingface/transformers" },
+  { "id": "mlx", "name": "Apple MLX", "backends": ["metal"], "formats": ["native", "weight-only"], "url": "https://github.com/ml-explore/mlx" },
+  { "id": "diffusers", "name": "Diffusers", "backends": ["cuda", "rocm", "metal", "oneapi", "cpu"], "formats": ["native", "fp8"], "url": "https://github.com/huggingface/diffusers" },
+  { "id": "comfyui", "name": "ComfyUI", "backends": ["cuda", "rocm", "metal", "oneapi", "cpu"], "formats": ["native", "fp8", "gguf"], "url": "https://github.com/comfyanonymous/ComfyUI" },
+  { "id": "whisper.cpp", "name": "whisper.cpp", "backends": ["cuda", "metal", "vulkan", "cpu"], "formats": ["gguf", "native"], "url": "https://github.com/ggml-org/whisper.cpp" },
+  { "id": "onnx", "name": "ONNX Runtime", "backends": ["cuda", "rocm", "oneapi", "cpu"], "formats": ["native", "weight-only"], "url": "https://onnxruntime.ai" },
+  { "id": "sentence-transformers", "name": "Sentence Transformers", "backends": ["cuda", "rocm", "metal", "cpu"], "formats": ["native"], "url": "https://github.com/UKPLab/sentence-transformers" }
+]

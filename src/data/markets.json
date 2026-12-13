@@ -1,0 +1,74 @@
+[
+  {
+    "id": "in",
+    "name": "India",
+    "currency": "INR",
+    "enabled": true,
+    "electricityTariff": {
+      "value": 8,
+      "currency": "INR",
+      "classification": "sample",
+      "note": "Illustrative assumption per kWh. Commercial tariffs vary by state and slab."
+    }
+  },
+  {
+    "id": "us",
+    "name": "United States",
+    "currency": "USD",
+    "enabled": false,
+    "electricityTariff": {
+      "value": 0.17,
+      "currency": "USD",
+      "classification": "sample",
+      "note": "Illustrative assumption per kWh."
+    }
+  },
+  {
+    "id": "uk",
+    "name": "United Kingdom",
+    "currency": "GBP",
+    "enabled": false,
+    "electricityTariff": {
+      "value": 0.25,
+      "currency": "GBP",
+      "classification": "sample",
+      "note": "Illustrative assumption per kWh."
+    }
+  },
+  {
+    "id": "eu",
+    "name": "European Union",
+    "currency": "EUR",
+    "enabled": false,
+    "electricityTariff": {
+      "value": 0.25,
+      "currency": "EUR",
+      "classification": "sample",
+      "note": "Illustrative assumption per kWh."
+    }
+  },
+  {
+    "id": "ae",
+    "name": "United Arab Emirates",
+    "currency": "AED",
+    "enabled": false,
+    "electricityTariff": {
+      "value": 0.4,
+      "currency": "AED",
+      "classification": "sample",
+      "note": "Illustrative assumption per kWh."
+    }
+  },
+  {
+    "id": "sg",
+    "name": "Singapore",
+    "currency": "SGD",
+    "enabled": false,
+    "electricityTariff": {
+      "value": 0.3,
+      "currency": "SGD",
+      "classification": "sample",
+      "note": "Illustrative assumption per kWh."
+    }
+  }
+]

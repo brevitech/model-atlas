@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fp32",
+    "label": "FP32",
+    "family": "native",
+    "bitsPerWeight": 32,
+    "requires": "FP32",
+    "runtimes": [
+      "transformers",
+      "onnx"
+    ],
+    "note": "Full precision; rarely used for inference."
+  },
+  {
+    "id": "bf16",
+    "label": "BF16 / FP16",
+    "family": "native",
+    "bitsPerWeight": 16,
+    "requires": "FP16",
+    "runtimes": [
+      "transformers",
+      "vllm",
+      "sglang",
+      "tgi",
+      "mlx",
+      "diffusers",
+      "comfyui",
+      "onnx"
+    ]
+  },
+  {
+    "id": "fp8",
+    "label": "FP8",
+    "family": "fp8",
+    "bitsPerWeight": 8,
+    "requires": "FP8",
+    "runtimes": [
+      "vllm",
+      "sglang",
+      "tensorrt-llm",
+      "diffusers",
+      "comfyui"
+    ],
+    "note": "Native speed needs FP8 tensor cores (Ada, Hopper, Blackwell, MI300)."
+  },
+  {
+    "id": "int8",
+    "label": "INT8 (weight-only)",
+    "family": "weight-only",
+    "bitsPerWeight": 8.25,
+    "requires": "INT8",
+    "runtimes": [
+      "transformers",
+      "vllm",
+      "tensorrt-llm",
+      "mlx",
+      "onnx"
+    ]
+  },
+  {
+    "id": "int4",
+    "label": "INT4 (AWQ / GPTQ)",
+    "family": "weight-only",
+    "bitsPerWeight": 4.25,
+    "requires": "INT4",
+    "runtimes": [
+      "vllm",
+      "transformers",
+      "tensorrt-llm",
+      "tgi",
+      "mlx"
+    ],
+    "note": "Group-wise scales add ~0.25 bit/weight."
+  },
+  {
+    "id": "mxfp4",
+    "label": "MXFP4 (native release)",
+    "family": "weight-only",
+    "bitsPerWeight": 4.25,
+    "requires": "INT4",
+    "runtimes": [
+      "vllm",
+      "transformers",
+      "ollama",
+      "llama.cpp",
+      "lm-studio"
+    ],
+    "note": "Released natively in MXFP4 (MoE weights). Hardware without FP4 dequantises on the fly."
+  },
+  {
+    "id": "gguf-q8_0",
+    "label": "GGUF Q8_0",
+    "family": "gguf",
+    "bitsPerWeight": 8.5,
+    "requires": "INT8",
+    "runtimes": [
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ]
+  },
+  {
+    "id": "gguf-q6_k",
+    "label": "GGUF Q6_K",
+    "family": "gguf",
+    "bitsPerWeight": 6.56,
+    "requires": "INT8",
+    "runtimes": [
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ]
+  },
+  {
+    "id": "gguf-q5_k_m",
+    "label": "GGUF Q5_K_M",
+    "family": "gguf",
+    "bitsPerWeight": 5.69,
+    "requires": "INT4",
+    "runtimes": [
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ]
+  },
+  {
+    "id": "gguf-q4_k_m",
+    "label": "GGUF Q4_K_M",
+    "family": "gguf",
+    "bitsPerWeight": 4.85,
+    "requires": "INT4",
+    "runtimes": [
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ]
+  },
+  {
+    "id": "gguf-q3_k_m",
+    "label": "GGUF Q3_K_M",
+    "family": "gguf",
+    "bitsPerWeight": 3.91,
+    "requires": "INT4",
+    "runtimes": [
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ],
+    "note": "Noticeable quality loss on smaller models."
+  },
+  {
+    "id": "gguf-q2_k",
+    "label": "GGUF Q2_K",
+    "family": "gguf",
+    "bitsPerWeight": 2.96,
+    "requires": "INT4",
+    "runtimes": [
+      "llama.cpp",
+      "ollama",
+      "lm-studio"
+    ],
+    "note": "Heavy quality loss; experimentation only."
+  }
+]

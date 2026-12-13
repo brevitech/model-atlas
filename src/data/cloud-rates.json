@@ -1,0 +1,58 @@
+[
+  {
+    "hardwareId": "h100-sxm",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 220,
+    "currency": "INR",
+    "classification": "sample"
+  },
+  {
+    "hardwareId": "h200-sxm",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 310,
+    "currency": "INR",
+    "classification": "sample"
+  },
+  {
+    "hardwareId": "a100-80-sxm",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 140,
+    "currency": "INR",
+    "classification": "sample"
+  },
+  {
+    "hardwareId": "l40s",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 95,
+    "currency": "INR",
+    "classification": "sample"
+  },
+  {
+    "hardwareId": "rtx-4090",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 45,
+    "currency": "INR",
+    "classification": "sample"
+  },
+  {
+    "hardwareId": "mi300x",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 230,
+    "currency": "INR",
+    "classification": "sample"
+  },
+  {
+    "hardwareId": "rtx-pro-6000-bw",
+    "market": "in",
+    "provider": "Sample cloud provider",
+    "perGpuHour": 120,
+    "currency": "INR",
+    "classification": "sample"
+  }
+]

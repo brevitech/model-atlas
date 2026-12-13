@@ -1,0 +1,470 @@
+[
+  {
+    "hardwareId": "rtx-5090",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 262000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-5090",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 289000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-5090",
+    "market": "in",
+    "seller": "Sample seller C",
+    "price": 315000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-5080",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 118000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-5080",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 129000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-5080",
+    "market": "in",
+    "seller": "Sample seller C",
+    "price": 142000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-4090",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 185000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-4090",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 199000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-4090",
+    "market": "in",
+    "seller": "Sample seller C",
+    "price": 224000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-4060ti-16",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 46000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-4060ti-16",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 49500,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-4060ti-16",
+    "market": "in",
+    "seller": "Sample seller C",
+    "price": 53000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-3090",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 78000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-3090",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 92000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-pro-6000-bw",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 820000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-pro-6000-bw",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 895000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-6000-ada",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 640000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rtx-6000-ada",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 705000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rx-7900xtx",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 92000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rx-7900xtx",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 99000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "rx-7900xtx",
+    "market": "in",
+    "seller": "Sample seller C",
+    "price": 108000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "arc-b580",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 25500,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "arc-b580",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 27500,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "arc-b580",
+    "market": "in",
+    "seller": "Sample seller C",
+    "price": 29900,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "mac-studio-m3-ultra-96",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 439900,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "macbook-pro-m4-max-128",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 489900,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "dgx-spark",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 385000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "dgx-spark",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 410000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "cpu-9950x-128",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 118000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "cpu-9950x-128",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 129000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "2x-rtx-4090",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 420000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "2x-rtx-4090",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 455000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "2x-rtx-5090",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 590000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "2x-rtx-5090",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 640000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "4x-rtx-3090",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 360000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "4x-rtx-3090",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 410000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "ws-4x-rtx-pro-6000",
+    "market": "in",
+    "seller": "Sample seller A",
+    "price": 3900000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "ws-4x-rtx-pro-6000",
+    "market": "in",
+    "seller": "Sample seller B",
+    "price": 4300000,
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "sample",
+    "affiliate": false
+  },
+  {
+    "hardwareId": "a100-80-sxm",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "h100-sxm",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "h200-sxm",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "l40s",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "mi300x",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "gaudi3",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "mac-studio-m3-ultra-512",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "dgx-h100",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "hgx-h200-8",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "mi300x-8",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  },
+  {
+    "hardwareId": "rack-4x-dgx-h100",
+    "market": "in",
+    "seller": "Authorised enterprise partners",
+    "currency": "INR",
+    "availability": "unknown",
+    "classification": "on-request"
+  }
+]

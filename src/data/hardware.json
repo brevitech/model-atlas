@@ -1,0 +1,1400 @@
+[
+  {
+    "id": "rtx-5090",
+    "name": "GeForce RTX 5090",
+    "manufacturer": "NVIDIA",
+    "category": "geforce",
+    "memoryGB": 32,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR7",
+    "deviceCount": 1,
+    "bandwidthGBs": 1792,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Blackwell"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "21,760"
+      },
+      {
+        "label": "AI TOPS (FP4, sparse)",
+        "value": "3,352"
+      }
+    ],
+    "powerW": 575,
+    "connectivity": [
+      "PCIe 5.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4",
+      "FP4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 1999,
+      "source": {
+        "label": "NVIDIA launch MSRP",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/"
+      }
+    },
+    "source": {
+      "label": "NVIDIA RTX 5090 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/"
+    },
+    "featured": true
+  },
+  {
+    "id": "rtx-5080",
+    "name": "GeForce RTX 5080",
+    "manufacturer": "NVIDIA",
+    "category": "geforce",
+    "memoryGB": 16,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR7",
+    "deviceCount": 1,
+    "bandwidthGBs": 960,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Blackwell"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "10,752"
+      },
+      {
+        "label": "AI TOPS (FP4, sparse)",
+        "value": "1,801"
+      }
+    ],
+    "powerW": 360,
+    "connectivity": [
+      "PCIe 5.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4",
+      "FP4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 999,
+      "source": {
+        "label": "NVIDIA launch MSRP",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/"
+      }
+    },
+    "source": {
+      "label": "NVIDIA RTX 5080 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/"
+    }
+  },
+  {
+    "id": "rtx-4090",
+    "name": "GeForce RTX 4090",
+    "manufacturer": "NVIDIA",
+    "category": "geforce",
+    "memoryGB": 24,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6X",
+    "deviceCount": 1,
+    "bandwidthGBs": 1008,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Ada Lovelace"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "16,384"
+      },
+      {
+        "label": "FP32",
+        "value": "82.6 TFLOPS"
+      }
+    ],
+    "powerW": 450,
+    "connectivity": [
+      "PCIe 4.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 1599,
+      "source": {
+        "label": "NVIDIA launch MSRP",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/"
+      }
+    },
+    "source": {
+      "label": "NVIDIA RTX 4090 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/"
+    },
+    "featured": true
+  },
+  {
+    "id": "rtx-4060ti-16",
+    "name": "GeForce RTX 4060 Ti 16GB",
+    "manufacturer": "NVIDIA",
+    "category": "geforce",
+    "memoryGB": 16,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6",
+    "deviceCount": 1,
+    "bandwidthGBs": 288,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Ada Lovelace"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "4,352"
+      },
+      {
+        "label": "FP32",
+        "value": "22.1 TFLOPS"
+      }
+    ],
+    "powerW": 165,
+    "connectivity": [
+      "PCIe 4.0 x8"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 499,
+      "source": {
+        "label": "NVIDIA launch MSRP",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/"
+      }
+    },
+    "source": {
+      "label": "NVIDIA RTX 4060 Ti specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/"
+    }
+  },
+  {
+    "id": "rtx-3090",
+    "name": "GeForce RTX 3090",
+    "manufacturer": "NVIDIA",
+    "category": "geforce",
+    "memoryGB": 24,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6X",
+    "deviceCount": 1,
+    "bandwidthGBs": 936,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Ampere"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "10,496"
+      },
+      {
+        "label": "FP32",
+        "value": "35.6 TFLOPS"
+      }
+    ],
+    "powerW": 350,
+    "connectivity": [
+      "PCIe 4.0 x16",
+      "NVLink bridge (2-way)"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 1499,
+      "source": {
+        "label": "NVIDIA launch MSRP",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/"
+      }
+    },
+    "source": {
+      "label": "NVIDIA RTX 3090 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/"
+    },
+    "notes": "Discontinued; mostly available used. No FP8 tensor cores."
+  },
+  {
+    "id": "rtx-pro-6000-bw",
+    "name": "RTX PRO 6000 Blackwell Workstation",
+    "manufacturer": "NVIDIA",
+    "category": "rtx-pro",
+    "memoryGB": 96,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR7 ECC",
+    "deviceCount": 1,
+    "bandwidthGBs": 1792,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Blackwell"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "24,064"
+      },
+      {
+        "label": "AI TOPS (FP4, sparse)",
+        "value": "4,000"
+      }
+    ],
+    "powerW": 600,
+    "connectivity": [
+      "PCIe 5.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4",
+      "FP4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "source": {
+      "label": "NVIDIA RTX PRO 6000 Blackwell",
+      "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/"
+    },
+    "featured": true
+  },
+  {
+    "id": "rtx-6000-ada",
+    "name": "RTX 6000 Ada Generation",
+    "manufacturer": "NVIDIA",
+    "category": "rtx-pro",
+    "memoryGB": 48,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6 ECC",
+    "deviceCount": 1,
+    "bandwidthGBs": 960,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Ada Lovelace"
+      },
+      {
+        "label": "CUDA cores",
+        "value": "18,176"
+      },
+      {
+        "label": "FP32",
+        "value": "91.1 TFLOPS"
+      }
+    ],
+    "powerW": 300,
+    "connectivity": [
+      "PCIe 4.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "source": {
+      "label": "NVIDIA RTX 6000 Ada",
+      "url": "https://www.nvidia.com/en-us/design-visualization/rtx-6000/"
+    }
+  },
+  {
+    "id": "a100-80-sxm",
+    "name": "A100 80GB SXM",
+    "manufacturer": "NVIDIA",
+    "category": "nvidia-dc",
+    "memoryGB": 80,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM2e",
+    "deviceCount": 1,
+    "bandwidthGBs": 2039,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Ampere"
+      },
+      {
+        "label": "FP16 Tensor (dense)",
+        "value": "312 TFLOPS"
+      },
+      {
+        "label": "INT8 Tensor (dense)",
+        "value": "624 TOPS"
+      }
+    ],
+    "powerW": 400,
+    "connectivity": [
+      "NVLink 600 GB/s",
+      "PCIe 4.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "chip",
+    "source": {
+      "label": "NVIDIA A100 datasheet",
+      "url": "https://www.nvidia.com/en-us/data-center/a100/"
+    }
+  },
+  {
+    "id": "h100-sxm",
+    "name": "H100 SXM 80GB",
+    "manufacturer": "NVIDIA",
+    "category": "nvidia-dc",
+    "memoryGB": 80,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3",
+    "deviceCount": 1,
+    "bandwidthGBs": 3350,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Hopper"
+      },
+      {
+        "label": "FP16 Tensor (dense)",
+        "value": "989 TFLOPS"
+      },
+      {
+        "label": "FP8 Tensor (dense)",
+        "value": "1,979 TFLOPS"
+      }
+    ],
+    "powerW": 700,
+    "connectivity": [
+      "NVLink 900 GB/s",
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "chip",
+    "source": {
+      "label": "NVIDIA H100 datasheet",
+      "url": "https://www.nvidia.com/en-us/data-center/h100/"
+    },
+    "featured": true
+  },
+  {
+    "id": "h200-sxm",
+    "name": "H200 SXM 141GB",
+    "manufacturer": "NVIDIA",
+    "category": "nvidia-dc",
+    "memoryGB": 141,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3e",
+    "deviceCount": 1,
+    "bandwidthGBs": 4800,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Hopper"
+      },
+      {
+        "label": "FP16 Tensor (dense)",
+        "value": "989 TFLOPS"
+      },
+      {
+        "label": "FP8 Tensor (dense)",
+        "value": "1,979 TFLOPS"
+      }
+    ],
+    "powerW": 700,
+    "connectivity": [
+      "NVLink 900 GB/s",
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "chip",
+    "source": {
+      "label": "NVIDIA H200",
+      "url": "https://www.nvidia.com/en-us/data-center/h200/"
+    }
+  },
+  {
+    "id": "l40s",
+    "name": "L40S",
+    "manufacturer": "NVIDIA",
+    "category": "nvidia-dc",
+    "memoryGB": 48,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6 ECC",
+    "deviceCount": 1,
+    "bandwidthGBs": 864,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Ada Lovelace"
+      },
+      {
+        "label": "FP8 Tensor (dense)",
+        "value": "733 TFLOPS"
+      },
+      {
+        "label": "FP32",
+        "value": "91.6 TFLOPS"
+      }
+    ],
+    "powerW": 350,
+    "connectivity": [
+      "PCIe 4.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "gpu",
+    "source": {
+      "label": "NVIDIA L40S",
+      "url": "https://www.nvidia.com/en-us/data-center/l40s/"
+    }
+  },
+  {
+    "id": "rx-7900xtx",
+    "name": "Radeon RX 7900 XTX",
+    "manufacturer": "AMD",
+    "category": "amd",
+    "memoryGB": 24,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6",
+    "deviceCount": 1,
+    "bandwidthGBs": 960,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "RDNA 3"
+      },
+      {
+        "label": "Compute units",
+        "value": "96"
+      },
+      {
+        "label": "FP32",
+        "value": "61.4 TFLOPS"
+      }
+    ],
+    "powerW": 355,
+    "connectivity": [
+      "PCIe 4.0 x16"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "rocm",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 999,
+      "source": {
+        "label": "AMD launch MSRP",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html"
+      }
+    },
+    "source": {
+      "label": "AMD RX 7900 XTX specifications",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7900xtx.html"
+    },
+    "featured": true
+  },
+  {
+    "id": "mi300x",
+    "name": "Instinct MI300X",
+    "manufacturer": "AMD",
+    "category": "amd",
+    "memoryGB": 192,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3",
+    "deviceCount": 1,
+    "bandwidthGBs": 5300,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "CDNA 3"
+      },
+      {
+        "label": "FP16 (dense)",
+        "value": "1,307 TFLOPS"
+      },
+      {
+        "label": "FP8 (dense)",
+        "value": "2,615 TFLOPS"
+      }
+    ],
+    "powerW": 750,
+    "connectivity": [
+      "Infinity Fabric",
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "rocm"
+    ],
+    "model3d": "chip",
+    "source": {
+      "label": "AMD Instinct MI300X",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html"
+    }
+  },
+  {
+    "id": "arc-b580",
+    "name": "Arc B580",
+    "manufacturer": "Intel",
+    "category": "intel",
+    "memoryGB": 12,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6",
+    "deviceCount": 1,
+    "bandwidthGBs": 456,
+    "compute": [
+      {
+        "label": "Architecture",
+        "value": "Xe2 (Battlemage)"
+      },
+      {
+        "label": "Xe cores",
+        "value": "20"
+      },
+      {
+        "label": "AI TOPS (INT8)",
+        "value": "233"
+      }
+    ],
+    "powerW": 190,
+    "connectivity": [
+      "PCIe 4.0 x8"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "oneapi",
+      "vulkan"
+    ],
+    "model3d": "gpu",
+    "launchPriceUSD": {
+      "value": 249,
+      "source": {
+        "label": "Intel launch MSRP",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html"
+      }
+    },
+    "source": {
+      "label": "Intel Arc B580 specifications",
+      "url": "https://www.intel.com/content/www/us/en/products/sku/241598/intel-arc-b580-graphics/specifications.html"
+    }
+  },
+  {
+    "id": "gaudi3",
+    "name": "Gaudi 3 (OAM)",
+    "manufacturer": "Intel",
+    "category": "accelerator",
+    "memoryGB": 128,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM2e",
+    "deviceCount": 1,
+    "bandwidthGBs": 3700,
+    "compute": [
+      {
+        "label": "Type",
+        "value": "AI accelerator"
+      },
+      {
+        "label": "FP8 / BF16 matrix",
+        "value": "1,835 TFLOPS"
+      }
+    ],
+    "powerW": 900,
+    "connectivity": [
+      "24x 200GbE RoCE",
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8"
+    ],
+    "backends": [
+      "gaudi"
+    ],
+    "model3d": "chip",
+    "source": {
+      "label": "Intel Gaudi 3",
+      "url": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html"
+    }
+  },
+  {
+    "id": "mac-studio-m3-ultra-96",
+    "name": "Mac Studio (M3 Ultra, 96GB)",
+    "manufacturer": "Apple",
+    "category": "apple",
+    "memoryGB": 96,
+    "memoryKind": "unified",
+    "memoryType": "LPDDR5 unified",
+    "deviceCount": 1,
+    "bandwidthGBs": 819,
+    "compute": [
+      {
+        "label": "Chip",
+        "value": "M3 Ultra"
+      },
+      {
+        "label": "GPU cores",
+        "value": "60 (base) / 80"
+      },
+      {
+        "label": "Neural Engine",
+        "value": "32-core"
+      }
+    ],
+    "powerW": 480,
+    "connectivity": [
+      "Thunderbolt 5",
+      "10Gb Ethernet"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "metal",
+      "cpu"
+    ],
+    "model3d": "compact",
+    "launchPriceUSD": {
+      "value": 3999,
+      "source": {
+        "label": "Apple US starting price",
+        "url": "https://www.apple.com/mac-studio/specs/"
+      }
+    },
+    "source": {
+      "label": "Apple Mac Studio tech specs",
+      "url": "https://www.apple.com/mac-studio/specs/"
+    },
+    "featured": true,
+    "notes": "Power is Apple's maximum continuous rating, not typical draw. macOS lets the GPU use ~75% of unified memory by default."
+  },
+  {
+    "id": "mac-studio-m3-ultra-512",
+    "name": "Mac Studio (M3 Ultra, 512GB)",
+    "manufacturer": "Apple",
+    "category": "apple",
+    "memoryGB": 512,
+    "memoryKind": "unified",
+    "memoryType": "LPDDR5 unified",
+    "deviceCount": 1,
+    "bandwidthGBs": 819,
+    "compute": [
+      {
+        "label": "Chip",
+        "value": "M3 Ultra (80-core GPU)"
+      },
+      {
+        "label": "GPU cores",
+        "value": "80"
+      },
+      {
+        "label": "Neural Engine",
+        "value": "32-core"
+      }
+    ],
+    "powerW": 480,
+    "connectivity": [
+      "Thunderbolt 5",
+      "10Gb Ethernet"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "metal",
+      "cpu"
+    ],
+    "model3d": "compact",
+    "source": {
+      "label": "Apple Mac Studio tech specs",
+      "url": "https://www.apple.com/mac-studio/specs/"
+    },
+    "notes": "Build-to-order configuration. Power is Apple's maximum continuous rating."
+  },
+  {
+    "id": "macbook-pro-m4-max-128",
+    "name": "MacBook Pro 16 (M4 Max, 128GB)",
+    "manufacturer": "Apple",
+    "category": "apple",
+    "memoryGB": 128,
+    "memoryKind": "unified",
+    "memoryType": "LPDDR5X unified",
+    "deviceCount": 1,
+    "bandwidthGBs": 546,
+    "compute": [
+      {
+        "label": "Chip",
+        "value": "M4 Max (16-core CPU)"
+      },
+      {
+        "label": "GPU cores",
+        "value": "40"
+      },
+      {
+        "label": "Neural Engine",
+        "value": "16-core"
+      }
+    ],
+    "powerW": 140,
+    "connectivity": [
+      "Thunderbolt 5"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "metal",
+      "cpu"
+    ],
+    "model3d": "compact",
+    "source": {
+      "label": "Apple MacBook Pro tech specs",
+      "url": "https://www.apple.com/macbook-pro/specs/"
+    },
+    "notes": "Power shown is the bundled 140W adapter rating."
+  },
+  {
+    "id": "dgx-spark",
+    "name": "DGX Spark",
+    "manufacturer": "NVIDIA",
+    "category": "workstation",
+    "memoryGB": 128,
+    "memoryKind": "unified",
+    "memoryType": "LPDDR5x unified",
+    "deviceCount": 1,
+    "bandwidthGBs": 273,
+    "compute": [
+      {
+        "label": "Superchip",
+        "value": "GB10 Grace Blackwell"
+      },
+      {
+        "label": "AI performance (FP4, sparse)",
+        "value": "1 PFLOP"
+      }
+    ],
+    "powerW": 240,
+    "connectivity": [
+      "ConnectX-7 200Gb",
+      "10GbE",
+      "USB-C"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4",
+      "FP4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "compact",
+    "source": {
+      "label": "NVIDIA DGX Spark",
+      "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+    },
+    "featured": true,
+    "notes": "Power shown is the external power supply rating."
+  },
+  {
+    "id": "cpu-9950x-128",
+    "name": "Ryzen 9 9950X + 128GB DDR5 (reference build)",
+    "manufacturer": "AMD",
+    "category": "cpu",
+    "memoryGB": 128,
+    "memoryKind": "system",
+    "memoryType": "DDR5-5600, dual channel",
+    "deviceCount": 1,
+    "bandwidthGBs": 89.6,
+    "compute": [
+      {
+        "label": "Cores / threads",
+        "value": "16 / 32"
+      },
+      {
+        "label": "ISA",
+        "value": "AVX-512"
+      },
+      {
+        "label": "Memory bandwidth",
+        "value": "89.6 GB/s theoretical"
+      }
+    ],
+    "powerW": 170,
+    "connectivity": [
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cpu"
+    ],
+    "model3d": "chip",
+    "source": {
+      "label": "AMD Ryzen 9 9950X",
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html"
+    },
+    "notes": "Reference CPU-only build. Bandwidth is the theoretical dual-channel DDR5-5600 figure; power is CPU TDP only."
+  },
+  {
+    "id": "2x-rtx-4090",
+    "name": "2x GeForce RTX 4090",
+    "manufacturer": "NVIDIA",
+    "category": "multi-gpu",
+    "memoryGB": 24,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6X",
+    "deviceCount": 2,
+    "bandwidthGBs": 1008,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "2x RTX 4090"
+      },
+      {
+        "label": "Total VRAM",
+        "value": "48 GB"
+      },
+      {
+        "label": "Interconnect",
+        "value": "PCIe only"
+      }
+    ],
+    "powerW": 1150,
+    "connectivity": [
+      "PCIe 4.0 (no NVLink)"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "workstation",
+    "composedOf": [
+      {
+        "id": "rtx-4090",
+        "count": 2
+      }
+    ],
+    "source": {
+      "label": "Derived from RTX 4090 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/"
+    },
+    "notes": "Derived configuration. Power = 2x 450W GPUs + ~250W host (estimate). Tensor parallel over PCIe adds overhead."
+  },
+  {
+    "id": "2x-rtx-5090",
+    "name": "2x GeForce RTX 5090",
+    "manufacturer": "NVIDIA",
+    "category": "multi-gpu",
+    "memoryGB": 32,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR7",
+    "deviceCount": 2,
+    "bandwidthGBs": 1792,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "2x RTX 5090"
+      },
+      {
+        "label": "Total VRAM",
+        "value": "64 GB"
+      },
+      {
+        "label": "Interconnect",
+        "value": "PCIe only"
+      }
+    ],
+    "powerW": 1400,
+    "connectivity": [
+      "PCIe 5.0 (no NVLink)"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4",
+      "FP4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "workstation",
+    "composedOf": [
+      {
+        "id": "rtx-5090",
+        "count": 2
+      }
+    ],
+    "source": {
+      "label": "Derived from RTX 5090 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/"
+    },
+    "notes": "Derived configuration. Power = 2x 575W + ~250W host (estimate)."
+  },
+  {
+    "id": "4x-rtx-3090",
+    "name": "4x GeForce RTX 3090",
+    "manufacturer": "NVIDIA",
+    "category": "multi-gpu",
+    "memoryGB": 24,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR6X",
+    "deviceCount": 4,
+    "bandwidthGBs": 936,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "4x RTX 3090"
+      },
+      {
+        "label": "Total VRAM",
+        "value": "96 GB"
+      },
+      {
+        "label": "Interconnect",
+        "value": "PCIe (+ optional 2-way NVLink pairs)"
+      }
+    ],
+    "powerW": 1700,
+    "connectivity": [
+      "PCIe 4.0",
+      "NVLink bridge pairs"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda",
+      "vulkan"
+    ],
+    "model3d": "workstation",
+    "composedOf": [
+      {
+        "id": "rtx-3090",
+        "count": 4
+      }
+    ],
+    "source": {
+      "label": "Derived from RTX 3090 specifications",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/"
+    },
+    "notes": "Derived configuration. Power = 4x 350W + ~300W host (estimate)."
+  },
+  {
+    "id": "ws-4x-rtx-pro-6000",
+    "name": "AI Workstation: 4x RTX PRO 6000 Blackwell",
+    "manufacturer": "NVIDIA (GPUs)",
+    "category": "workstation",
+    "memoryGB": 96,
+    "memoryKind": "dedicated",
+    "memoryType": "GDDR7 ECC",
+    "deviceCount": 4,
+    "bandwidthGBs": 1792,
+    "systemRamGB": 512,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "4x RTX PRO 6000 Blackwell"
+      },
+      {
+        "label": "Total VRAM",
+        "value": "384 GB"
+      },
+      {
+        "label": "Host RAM",
+        "value": "512 GB (assumed)"
+      }
+    ],
+    "powerW": 2800,
+    "connectivity": [
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4",
+      "FP4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "workstation",
+    "composedOf": [
+      {
+        "id": "rtx-pro-6000-bw",
+        "count": 4
+      }
+    ],
+    "source": {
+      "label": "Derived from RTX PRO 6000 specifications",
+      "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/"
+    },
+    "featured": true,
+    "notes": "Derived configuration. Power = 4x 600W + ~400W platform (estimate). Needs Max-Q or a platform rated for this load."
+  },
+  {
+    "id": "dgx-h100",
+    "name": "DGX H100 (8x H100 SXM)",
+    "manufacturer": "NVIDIA",
+    "category": "server",
+    "memoryGB": 80,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3",
+    "deviceCount": 8,
+    "bandwidthGBs": 3350,
+    "systemRamGB": 2048,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "8x H100 SXM"
+      },
+      {
+        "label": "Total GPU memory",
+        "value": "640 GB"
+      },
+      {
+        "label": "FP8 (dense, total)",
+        "value": "~15.8 PFLOPS"
+      }
+    ],
+    "powerW": 10200,
+    "connectivity": [
+      "NVLink / NVSwitch 900 GB/s per GPU",
+      "8x 400Gb/s ConnectX-7"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "server",
+    "composedOf": [
+      {
+        "id": "h100-sxm",
+        "count": 8
+      }
+    ],
+    "source": {
+      "label": "NVIDIA DGX H100 datasheet",
+      "url": "https://www.nvidia.com/en-us/data-center/dgx-h100/"
+    },
+    "featured": true,
+    "notes": "Power is the system maximum (~10.2 kW)."
+  },
+  {
+    "id": "hgx-h200-8",
+    "name": "HGX H200 server (8x H200)",
+    "manufacturer": "NVIDIA (platform)",
+    "category": "server",
+    "memoryGB": 141,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3e",
+    "deviceCount": 8,
+    "bandwidthGBs": 4800,
+    "systemRamGB": 2048,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "8x H200 SXM"
+      },
+      {
+        "label": "Total GPU memory",
+        "value": "1,128 GB"
+      }
+    ],
+    "powerW": 10200,
+    "connectivity": [
+      "NVLink / NVSwitch 900 GB/s per GPU"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "server",
+    "composedOf": [
+      {
+        "id": "h200-sxm",
+        "count": 8
+      }
+    ],
+    "source": {
+      "label": "NVIDIA H200",
+      "url": "https://www.nvidia.com/en-us/data-center/h200/"
+    },
+    "notes": "Derived configuration; power assumed similar to DGX H100 (estimate). OEM systems vary."
+  },
+  {
+    "id": "mi300x-8",
+    "name": "8x Instinct MI300X platform",
+    "manufacturer": "AMD (platform)",
+    "category": "server",
+    "memoryGB": 192,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3",
+    "deviceCount": 8,
+    "bandwidthGBs": 5300,
+    "systemRamGB": 2048,
+    "compute": [
+      {
+        "label": "GPUs",
+        "value": "8x MI300X"
+      },
+      {
+        "label": "Total GPU memory",
+        "value": "1,536 GB"
+      }
+    ],
+    "powerW": 8000,
+    "connectivity": [
+      "Infinity Fabric mesh",
+      "PCIe 5.0"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "rocm"
+    ],
+    "model3d": "server",
+    "composedOf": [
+      {
+        "id": "mi300x",
+        "count": 8
+      }
+    ],
+    "source": {
+      "label": "AMD Instinct MI300X",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html"
+    },
+    "notes": "Derived configuration. Power = 8x 750W + ~2 kW platform (estimate)."
+  },
+  {
+    "id": "rack-4x-dgx-h100",
+    "name": "AI rack: 4x DGX H100 (32 GPUs)",
+    "manufacturer": "NVIDIA (systems)",
+    "category": "rack",
+    "memoryGB": 80,
+    "memoryKind": "dedicated",
+    "memoryType": "HBM3",
+    "deviceCount": 32,
+    "bandwidthGBs": 3350,
+    "compute": [
+      {
+        "label": "Systems",
+        "value": "4x DGX H100"
+      },
+      {
+        "label": "GPUs",
+        "value": "32x H100 SXM"
+      },
+      {
+        "label": "Total GPU memory",
+        "value": "2,560 GB"
+      }
+    ],
+    "powerW": 40800,
+    "connectivity": [
+      "InfiniBand / Ethernet fabric between nodes"
+    ],
+    "precisions": [
+      "FP32",
+      "FP16",
+      "BF16",
+      "FP8",
+      "INT8",
+      "INT4"
+    ],
+    "backends": [
+      "cuda"
+    ],
+    "model3d": "rack",
+    "composedOf": [
+      {
+        "id": "dgx-h100",
+        "count": 4
+      }
+    ],
+    "source": {
+      "label": "Derived from NVIDIA DGX H100 datasheet",
+      "url": "https://www.nvidia.com/en-us/data-center/dgx-h100/"
+    },
+    "notes": "Derived configuration (4x 10.2 kW). Excludes networking, storage and cooling. Cross-node inference needs a high-speed fabric."
+  }
+]
