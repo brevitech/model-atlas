@@ -85,7 +85,7 @@ export function Stat({ label, value, sub }: { label: string; value: ReactNode; s
   return (
     <div className="min-w-0">
       <p className="label">{label}</p>
-      <p className="num mt-0.5 truncate text-base font-semibold text-ink-100 sm:text-lg">{value}</p>
+      <p className="num mt-0.5 text-base font-semibold break-words text-ink-100 sm:text-lg">{value}</p>
       {sub && <p className="text-xs text-ink-400">{sub}</p>}
     </div>
   )
@@ -113,7 +113,7 @@ export function SelectField<T extends string>({ label, value, onChange, options,
   label: string; value: T; onChange(v: T): void; options: { value: T; label: string; disabled?: boolean }[]; className?: string
 }) {
   return (
-    <label className={`block ${className}`}>
+    <label className={`block min-w-0 ${className}`}>
       <span className="label mb-1 block">{label}</span>
       <select className="field" value={value} onChange={(e) => onChange(e.target.value as T)}>
         {options.map((o) => <option key={o.value} value={o.value} disabled={o.disabled}>{o.label}</option>)}

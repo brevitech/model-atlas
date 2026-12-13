@@ -22,7 +22,8 @@ export default function Compare() {
   const items = useMemo(() => ids.map((id) => {
     const h = hardwareById.get(id)!
     const price = summarise(id, market, currency, prices, fxTable)
-    const perf = evaluate(modelById.get(PERF_REF.model)!, quantById.get(PERF_REF.quant)!, h, workload, runtimeBackends)
+    const perfRaw = evaluate(modelById.get(PERF_REF.model)!, quantById.get(PERF_REF.quant)!, h, workload, runtimeBackends)
+    const perf = { ...perfRaw, estTokensPerSec: perfRaw.status === 'compatible' || perfRaw.status === 'limited' ? perfRaw.estTokensPerSec : undefined }
     return { h, price, perf, totalMem: h.memoryGB * h.deviceCount }
   }), [ids, market, currency, workload])
 

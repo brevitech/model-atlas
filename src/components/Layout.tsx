@@ -33,9 +33,9 @@ function Header() {
             <BrevitechLogo className="mt-0.5 scale-90 origin-left" />
           </span>
         </Link>
-        <nav aria-label="Primary" className="ml-4 hidden flex-1 items-center gap-1 xl:flex">
+        <nav aria-label="Primary" className="ml-2 hidden flex-1 items-center gap-0.5 xl:flex">
           {NAV.slice(1).map((n) => (
-            <NavLink key={n.to} to={n.to} className={({ isActive }) => `rounded-lg px-3 py-2 text-sm transition ${isActive ? 'bg-ink-800 text-cyan-glow' : 'text-ink-300 hover:text-ink-100'}`}>{n.label}</NavLink>
+            <NavLink key={n.to} to={n.to} className={({ isActive }) => `rounded-lg px-2.5 py-2 text-sm whitespace-nowrap transition ${isActive ? 'bg-ink-800 text-cyan-glow' : 'text-ink-300 hover:text-ink-100'}`}>{n.label}</NavLink>
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-2">

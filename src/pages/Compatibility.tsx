@@ -12,11 +12,11 @@ const LANES: CompatStatus[] = ['compatible', 'limited', 'needs-more', 'not-recom
 
 function Lanes<T>({ items, status, render }: { items: T[]; status: (t: T) => CompatStatus; render: (t: T) => React.ReactNode }) {
   return (
-    <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+    <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4">
       {LANES.map((s) => {
         const xs = items.filter((i) => status(i) === s)
         return (
-          <section key={s} className="card flex flex-col p-3" aria-label={STATUS_LABEL[s]}>
+          <section key={s} className="card flex min-w-0 flex-col p-3" aria-label={STATUS_LABEL[s]}>
             <h3 className="mb-2 flex items-center gap-2 text-sm font-semibold"><span className={`h-2 w-2 rounded-full ${STATUS_DOT[s]}`} aria-hidden="true" />{STATUS_LABEL[s]}<span className="num ml-auto text-xs text-ink-400">{xs.length}</span></h3>
             <ul className="flex flex-col gap-1.5">{xs.length === 0 ? <li className="text-xs text-ink-400">None</li> : xs.map(render)}</ul>
           </section>
@@ -76,7 +76,7 @@ export default function Compatibility() {
               <dl className="mt-3 grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">
                 <div><dt className="label">Devices needed</dt><dd className="num text-ink-100">{focus.devicesNeeded > 1000 ? '—' : focus.devicesNeeded} × {hw.memoryGB} GB</dd></div>
                 <div><dt className="label">Max context that fits</dt><dd className="num text-ink-100">{focus.maxContextFit !== undefined ? focus.maxContextFit.toLocaleString() : 'n/a'}</dd></div>
-                <div><dt className="label">Decode upper bound <EstimateTag /></dt><dd className="num text-ink-100">{focus.estTokensPerSec !== undefined ? `${Math.round(focus.estTokensPerSec)} tok/s` : 'n/a'}</dd></div>
+                <div><dt className="label">Decode upper bound <EstimateTag /></dt><dd className="num text-ink-100">{focus.estTokensPerSec !== undefined && (focus.status === 'compatible' || focus.status === 'limited') ? `${Math.round(focus.estTokensPerSec)} tok/s` : 'n/a (does not fit)'}</dd></div>
                 <div><dt className="label">Runtimes</dt><dd className="text-ink-100">{focus.runtimeOptions.map((r) => runtimeById.get(r)?.name).join(', ') || 'None'}</dd></div>
               </dl>
             </article>

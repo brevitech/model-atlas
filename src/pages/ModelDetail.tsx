@@ -84,7 +84,7 @@ export default function ModelDetail() {
                 <div className="mt-3"><MemoryDiagram r={r} /></div>
                 <ul className="mt-2 space-y-1 text-xs text-ink-300">{r.reasons.map((x) => <li key={x}>• {x}</li>)}</ul>
                 <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink-400">
-                  {r.estTokensPerSec !== undefined && r.status !== 'needs-more' && <span>Decode upper bound ≈ <b className="num text-ink-200">{Math.round(r.estTokensPerSec)}</b> tok/s</span>}
+                  {r.estTokensPerSec !== undefined && (r.status === 'compatible' || r.status === 'limited') && <span>Decode upper bound ≈ <b className="num text-ink-200">{Math.round(r.estTokensPerSec)}</b> tok/s</span>}
                   {r.runtimeOptions.length > 0 && <span>Runtimes: {r.runtimeOptions.map((x) => runtimeById.get(x)?.name).join(', ')}</span>}
                 </div>
               </article>
